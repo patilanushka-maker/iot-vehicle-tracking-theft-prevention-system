@@ -103,16 +103,17 @@ IoT-Based Vehicle Tracking & Theft Prevention System/
 
 ## Dashboard Screenshots
 
-Add your captured dashboard screenshots to the `images/` folder using the filenames below to display them directly in this README:
+### 1. Dashboard Header and Simulation Controls
+![Dashboard Header and Simulation Controls](images/P2%20Out%20S1.jpg)
 
-### Dashboard Controls, Metrics, and Security Alerts
-![Dashboard Overview](images/dashboard-overview.png)
+### 2. Current Vehicle Status and Security Alerts
+![Current Vehicle Status and Security Alerts](images/P2%20Out%20S2.jpg)
 
-### Interactive Folium Map, Geofence Circle, and Route History
-![Map and Route History](images/map-and-route-history.png)
+### 3. Vehicle Location Map and Route History
+![Vehicle Location Map and Route History](images/P2%20Out%20S3.jpg)
 
-### Vehicle Tracking History Table and CSV Download
-![Tracking History and Export](images/tracking-history-and-export.png)
+### 4. Vehicle Tracking History Table and CSV Download
+![Vehicle Tracking History Table and CSV Download](images/P2%20Out%20S4.jpg)
 
 ---
 
